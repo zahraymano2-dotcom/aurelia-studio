@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aurelia Studio — Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AURELIA STUDIO</h1>
+        <p>Member Login</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+
+    <div class="form-box">
+        <h2>Welcome Back</h2>
+        <form action="index.html" method="post">
+            <label for="lemail">Email Address</label>
+            <input type="email" id="lemail" name="lemail" placeholder="you@example.com" required>
+
+            <label for="lpass">Password</label>
+            <input type="password" id="lpass" name="lpass" placeholder="Enter password" required>
+
+            <input type="checkbox" id="rem" name="rem">
+            <label for="rem" class="inline-label">Keep me signed in</label>
+            <br><br>
+
+            <input type="submit" value="Sign In" class="btn">
+            <input type="reset" value="Reset" class="btn-outline">
+        </form>
+        <p style="margin-top: 18px;">New here? <a href="signup.html"><b>Create an account</b></a></p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Aurelia Studio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
